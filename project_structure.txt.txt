@@ -1,0 +1,6 @@
+fishing-website/
+├── index.html
+├── README.md
+├── .gitignore
+└── assets/
+    └── (optional for future images)
